@@ -19,9 +19,9 @@
 
 console.log('======================MIT task N =========================')
 
-function palindromCheck(word) {
-	let teskari = word.split('').reverse().join('')
-	if (teskari === word) {
+function palindromCheck(soz) {
+	let teskari = soz.split('').reverse().join('')
+	if (teskari === soz) {
 		return true
 	} else {
 		return false
