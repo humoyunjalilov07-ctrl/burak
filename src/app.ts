@@ -1,6 +1,8 @@
 import express from 'express'
 import path from 'path'
 import router from './router'
+import routerAdmin from './routerAdmin'
+
 /**1- Etrance **/
 const app = express()
 app.use(express.static(path.join(__dirname, 'public')))
@@ -11,8 +13,9 @@ app.use(express.json())
 /**3- Views **/
 app.set('views', path.join(__dirname, 'views'))
 app.set('view engine', 'ejs')
-/**4- Routers **/
+/**4- Routers **/ //==============// Middleware Design Pattern
 
-app.use('/', router) // Middleware Design Pattern
+app.use('/admin', routerAdmin) //EJS
+app.use('/', router) //REACT
 
 export default app // module.exports =export default
