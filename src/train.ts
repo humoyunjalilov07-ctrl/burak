@@ -4,7 +4,7 @@ Project Standarts:
 -Naming standarts
     function,method,variable=> CAMEL          goHpme
     class => Pascal                           MemberServise
-    folders =>Kebab 													
+    folders,file =>Kebab 													
 	  css =>Snake																button_style
 
 		-Error handling
