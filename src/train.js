@@ -31,16 +31,40 @@
 
 // console.log(natija)
 
-console.log('======================MIT task O =========================')
+// console.log('======================MIT task O =========================')
 
-function yigindi(numbers) {
-	const result = numbers.reduce((total, curValue) => {
-		if (typeof curValue === 'number') {
-			return total + curValue
-		}
-		return total
-	}, 0)
+// function yigindi(numbers) {
+// 	const result = numbers.reduce((total, curValue) => {
+// 		if (typeof curValue === 'number') {
+// 			return total + curValue
+// 		}
+// 		return total
+// 	}, 0)
+// 	return result
+// }
+
+// console.log(yigindi([1, 7, 3, { value: true }, 9, 8, 7, 'salom', 9, 2, 5, 3]))
+
+// P-TASK
+
+// Shunday function yozing,
+// u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin.
+// MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
+
+console.log('======================MIT task P  =========================')
+
+function objectToArray(obj) {
+	const result = []
+	// const keys = Object.keys(member)
+	// const values = Object.values(member)
+	for (const keys of Object.keys(obj)) {
+		const values = obj[keys]
+		result.push([keys, values])
+	}
+
 	return result
 }
 
-console.log(yigindi([1, 7, 3, { value: true }, 9, 8, 7, 'salom', 9, 2, 5, 3]))
+const natija = objectToArray({ a: 10, b: 20 })
+
+console.log(natija)
