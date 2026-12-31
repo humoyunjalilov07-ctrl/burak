@@ -61,7 +61,7 @@ function objectToArray(obj) {
 		const values = obj[keys]
 		result.push([keys, values])
 	}
-
+	;``
 	return result
 }
 

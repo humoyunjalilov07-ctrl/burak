@@ -17,3 +17,6 @@ Rest API
 GraphQL API
 ...
 */
+
+// Traditional FD    =>  BSSR (Admin) => EJS
+// Modern FD        => SPA (User) => React, Vue, Angular
