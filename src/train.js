@@ -51,20 +51,34 @@
 // u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin.
 // MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
 
-console.log('======================MIT task P  =========================')
+// console.log('======================MIT task P  =========================')
 
-function objectToArray(obj) {
-	const result = []
-	// const keys = Object.keys(member)
-	// const values = Object.values(member)
-	for (const keys of Object.keys(obj)) {
-		const values = obj[keys]
-		result.push([keys, values])
+// function objectToArray(obj) {
+// 	const result = []
+// 	// const keys = Object.keys(member)
+// 	// const values = Object.values(member)
+// 	for (const keys of Object.keys(obj)) {
+// 		const values = obj[keys]
+// 		result.push([keys, values])
+// 	}
+// 	;``
+// 	return result
+// }
+
+// const natija = objectToArray({ a: 10, b: 20 })
+
+// console.log(natija)
+
+console.log('======================MIT task Q  =========================')
+
+function hasProperty(objekt, string) {
+	for (let key in objekt) {
+		if (key === string) {
+			return true
+		}
 	}
-	;``
-	return result
+	return false
 }
 
-const natija = objectToArray({ a: 10, b: 20 })
-
-console.log(natija)
+console.log(hasProperty({ name: 'BMW', model: 'M3' }, 'model'))
+console.log(hasProperty({ name: 'BMW', model: 'M3' }, 'year'))
